@@ -1,7 +1,5 @@
-function Description () {
-    return (
-        <h2>I am descriptions!</h2>
-    );
+function Description({ text }) {
+  return <p className="app-desc">{text}</p>;
 }
 
-export default Description; 
+export default Description;

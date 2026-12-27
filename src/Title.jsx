@@ -1,5 +1,5 @@
-function Title () {
-    return <h1>Our first Title</h1>;
+function Title({ text }) {
+  return <h1 className="app-title">{text}</h1>;
 }
 
 export default Title;
